@@ -1,0 +1,33 @@
+{
+ "n": 3585,
+ "name": "Backup & Photo Archive Shoot Planner",
+ "function": "plans a archived photos session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#94a3b8",
+ "layout": "pilltop",
+ "port": 35850,
+ "defaults": [
+  1000.0,
+  6.0,
+  10.0,
+  25.0
+ ],
+ "result": [
+  75.0,
+  166.67,
+  15.0,
+  800.0
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"38\" width=\"88\" height=\"58\" rx=\"6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"8\"/><path d=\"M16 38 L28 18 H92 L104 38 M44 66 H76\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\"/></svg>"
+}
